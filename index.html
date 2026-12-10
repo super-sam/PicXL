@@ -3,14 +3,100 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO Metadata -->
+    <title>PicXL — 100% Offline OCR to Excel (Images &amp; PDF to .xlsx)</title>
+    <meta name="title" content="PicXL — 100% Offline OCR to Excel (Images & PDF to .xlsx)" />
     <meta
       name="description"
-      content="PicXL — 100% client-side, offline-first OCR to Excel Progressive Web App. Convert batches of images and scanned PDFs into clean .xlsx spreadsheets entirely in your browser."
+      content="Convert batches of images (PNG, JPG, WebP) and scanned PDFs into clean .xlsx Excel spreadsheets 100% locally in your browser using WebAssembly OCR. Zero uploads, works completely offline."
     />
-    <meta name="theme-color" content="#0f172a" />
+    <meta
+      name="keywords"
+      content="PicXL, offline OCR, image to Excel, PDF to Excel, receipt OCR, table extraction, Tesseract.js, WebAssembly OCR, client-side OCR, SheetJS, xlsx converter, PWA"
+    />
+    <meta name="author" content="PicXL" />
+    <meta name="robots" content="index, follow" />
+    <meta name="application-name" content="PicXL" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f8fafc" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f172a" />
+    <link rel="canonical" href="https://super-sam.github.io/PicXL/" />
+
+    <!-- Open Graph / Facebook / LinkedIn / Slack / Discord -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PicXL" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://super-sam.github.io/PicXL/" />
+    <meta property="og:title" content="PicXL — 100% Offline OCR to Excel" />
+    <meta
+      property="og:description"
+      content="Drop receipts, tables, scans, and multi-page PDFs to extract structured data locally via WebAssembly OCR, review low-confidence cells side-by-side, and export clean .xlsx workbooks — zero uploads."
+    />
+    <meta property="og:image" content="https://super-sam.github.io/PicXL/og-image.png" />
+    <meta property="og:image:secure_url" content="https://super-sam.github.io/PicXL/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="PicXL — Offline-first WebAssembly OCR converting scanned receipts, tables, and PDFs into structured Excel spreadsheets locally in the browser"
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://super-sam.github.io/PicXL/" />
+    <meta name="twitter:title" content="PicXL — 100% Offline OCR to Excel" />
+    <meta
+      name="twitter:description"
+      content="100% client-side, offline-first OCR to Excel PWA. Convert images & scanned PDFs into editable .xlsx spreadsheets right in your browser with zero uploads."
+    />
+    <meta name="twitter:image" content="https://super-sam.github.io/PicXL/twitter-card.png" />
+    <meta
+      name="twitter:image:alt"
+      content="PicXL — Offline OCR to Excel converting images and PDFs to .xlsx locally in the browser"
+    />
+
+    <!-- PWA & Apple Touch Icons -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="PicXL" />
     <link rel="icon" type="image/svg+xml" href="./icon.svg" />
-    <link rel="apple-touch-icon" href="./pwa-192x192.png" />
-    <title>PicXL — Offline OCR to Excel</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "PicXL",
+        "alternateName": "PicXL — Offline OCR to Excel",
+        "url": "https://super-sam.github.io/PicXL/",
+        "image": "https://super-sam.github.io/PicXL/og-image.png",
+        "screenshot": "https://super-sam.github.io/PicXL/og-image.png",
+        "description": "100% client-side, offline-first Progressive Web App that converts batches of images and scanned PDFs into editable Excel (.xlsx) spreadsheets using WebAssembly OCR with zero server uploads.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires WebAssembly and HTML5 Canvas support",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "100% offline WebAssembly OCR with zero server uploads",
+          "Batch PNG, JPG, WebP and multi-page PDF rasterization at 2.5x scale",
+          "Canvas grayscale contrast boost and Otsu binarization",
+          "Smart table column reconstruction, document summary regex extraction, and line-by-line mode",
+          "Split-pane source image inspector with OCR bounding boxes and low-confidence cell highlighting",
+          "Single-sheet and multi-sheet .xlsx export plus TSV/CSV clipboard copy"
+        ]
+      }
+    </script>
     <script type="module" crossorigin src="/PicXL/assets/index-Bt_DCVbt.js"></script>
     <link rel="modulepreload" crossorigin href="/PicXL/assets/icons-BMGSguuz.js">
     <link rel="modulepreload" crossorigin href="/PicXL/assets/react-CvxiYke8.js">
